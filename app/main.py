@@ -17,4 +17,4 @@ app.include_router(room_search.router)
 
 @app.get("/")
 def home():
-    return {"message": "Hotel Management API is running"}
+    return {"message": "Hotel Management API is running  Fine" }
