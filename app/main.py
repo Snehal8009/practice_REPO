@@ -3,7 +3,7 @@ from app.routers import auth, room_type, staff, room,amenity,admin,room_image,ro
 
 
 app = FastAPI(
-    title="Hotel Management System"
+    title="Hotel Management System ........."
 )
 
 app.include_router(admin.router)
