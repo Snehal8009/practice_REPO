@@ -57,7 +57,7 @@ def update_staff_api(
     if db_staff is None:
         raise HTTPException(
             status_code=404,
-            detail="Staff not found"
+            detail="STAFF  ID DOES NOT  FOUND ....Please Check Staff Id"
         )
 
     return staff.update_staff(db, db_staff, staff_data)
