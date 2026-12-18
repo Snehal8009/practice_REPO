@@ -39,7 +39,7 @@ def get_staff_by_id_api(
     if db_staff is None:
         raise HTTPException(
             status_code=404,
-            detail="Staff not found"
+            detail="Staff not found ............please enter Valid Staff_id"
         )
 
     return db_staff
