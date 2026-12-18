@@ -90,7 +90,7 @@ def delete_room_api(
     db_room = db.query(Room).filter(Room.id == room_id).first()
 
     if db_room is None:
-        raise HTTPException(status_code=404, detail="Room not found")
+        raise HTTPException(status_code=404, detail="Room not found eith This id ....ENter valid room id")
 
     room.delete_room(db, db_room)
 
