@@ -42,7 +42,7 @@ def get_room_by_number_api(
     db_room = room.get_room_by_number(db, room_number)
 
     if db_room is None:
-        raise HTTPException(status_code=404, detail="Room not found")
+        raise HTTPException(status_code=404, detail="Room not found with this room number")
 
     return db_room
 
